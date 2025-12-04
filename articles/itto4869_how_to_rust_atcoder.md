@@ -1,7 +1,7 @@
 ---
 title: "Rustで始めるAtCoder"
 emoji: "💭"
-type: "idea" # tech: 技術記事 / idea: アイデア
+type: "tech" # tech: 技術記事 / idea: アイデア
 topics: [Rust, AtCoder]
 published: false
 ---
